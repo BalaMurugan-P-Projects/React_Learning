@@ -1,12 +1,21 @@
+import Content from "./Content";
+import Header from "./Header1"
+import Footer from "./Footer"; 
+
+import styled from 'styled-components'
+import Leaning from "./Learning";
+import Namechange from "./Namechange";
 function App(){
-  function handelNameChange(){
-    const names = ["Asta","yuno","Yami"];
-    const int  = Math.floor(Math.random()*3);
-    return names[int]
-  }
+  
   return(
-    <div>
-      <p>"Let's {handelNameChange()} be friends!</p>
+
+    <div className="App">
+      <Header />
+      
+      <Content />
+      <Footer />
+      <Leaning />
+      <Namechange />
     </div>
   );
 }
